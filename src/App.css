@@ -1,0 +1,70 @@
+
+.app {
+    max-width: 600px;       
+    margin: 40px auto;       
+    padding: 20px;
+    background-color: #fbfbfd;
+    border-radius: 12px;     
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    text-align: center;     
+    font-family: 'Arial', sans-serif; 
+}
+
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;             
+}
+
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;         
+    transition: 0.2s;      
+}
+
+input:focus {
+    border-color: #f9a825; 
+}
+
+/* Botão */
+button {
+    padding: 12px;
+    font-size: 16px;
+    background-color: #f9a825; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;       
+    transition: 0.2s;      
+}
+
+button:hover {
+    background-color: #ffb300; 
+}
+
+/* Resultado */
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e0f7fa; 
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
